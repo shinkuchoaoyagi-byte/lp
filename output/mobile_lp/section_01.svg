@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2400" viewBox="0 0 1080 2400"><style>
+.bg{fill:#EEF3F9}.bg2{fill:#F7FAFD}.navy{fill:#0C3A78}.txt{fill:#102A43}.orange{fill:#FF6A00}.blue{fill:#1F63C7}.green{fill:#10B981}
+.h1{font:700 80px "Noto Sans JP",sans-serif}.h2{font:700 56px "Noto Sans JP",sans-serif}.b{font:700 42px "Noto Sans JP",sans-serif}.m{font:500 34px "Noto Sans JP",sans-serif}.s{font:500 28px "Noto Sans JP",sans-serif}
+.card{fill:#fff;stroke:#C9D9EE;stroke-width:3}
+</style><rect class="bg" width="1080" height="2400"/><rect class="navy" width="1080" height="24"/><rect class="navy" y="2376" width="1080" height="24"/>
+<rect fill="#DDE8F5" y="24" width="1080" height="700"/><text x="60" y="110" class="m navy">店舗・法人向け</text>
+<text x="60" y="220" class="h1 navy">業務用エアコンが</text><text x="60" y="320" class="h1 orange">急に止まったら</text>
+<text x="60" y="420" class="b txt">エラーコード・症状を送るだけで</text><text x="60" y="480" class="b txt">修理可否・概算費用を確認</text>
+<rect x="60" y="560" rx="22" ry="22" width="290" height="90" class="green"/><text x="110" y="618" class="m" fill="white">LINEで相談</text>
+<rect x="380" y="560" rx="22" ry="22" width="290" height="90" class="blue"/><text x="435" y="618" class="m" fill="white">電話で相談</text>
+<rect x="700" y="560" rx="22" ry="22" width="320" height="90" class="orange"/><text x="735" y="618" class="m" fill="white">30秒診断</text>
+<rect x="60" y="760" rx="26" ry="26" width="960" height="380" class="card"/><text x="90" y="840" class="h2 navy">こんなお悩みに対応</text>
+<rect x="90" y="900" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="120" y="948" class="m txt">冷えない</text><rect x="390" y="900" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="420" y="948" class="m txt">異音がする</text><rect x="690" y="900" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="720" y="948" class="m txt">水漏れ</text><rect x="90" y="995" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="120" y="1043" class="m txt">におい</text><rect x="390" y="995" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="420" y="1043" class="m txt">エラー表示</text><rect x="690" y="995" rx="14" ry="14" width="270" height="76" fill="#F4F8FD" stroke="#D4E1F0"/><text x="720" y="1043" class="m txt">動かない</text></svg>

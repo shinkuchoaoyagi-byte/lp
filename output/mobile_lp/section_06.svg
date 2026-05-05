@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2400" viewBox="0 0 1080 2400"><style>
+.bg{fill:#EEF3F9}.bg2{fill:#F7FAFD}.navy{fill:#0C3A78}.txt{fill:#102A43}.orange{fill:#FF6A00}.blue{fill:#1F63C7}.green{fill:#10B981}
+.h1{font:700 80px "Noto Sans JP",sans-serif}.h2{font:700 56px "Noto Sans JP",sans-serif}.b{font:700 42px "Noto Sans JP",sans-serif}.m{font:500 34px "Noto Sans JP",sans-serif}.s{font:500 28px "Noto Sans JP",sans-serif}
+.card{fill:#fff;stroke:#C9D9EE;stroke-width:3}
+</style><rect fill="#0D356F" width="1080" height="2400"/><rect class="navy" width="1080" height="24"/><rect class="navy" y="2376" width="1080" height="24"/>
+<text x="60" y="120" class="h2" fill="white">最終CTA</text><text x="60" y="230" class="h2" fill="white">業務用エアコン停止トラブルを</text><text x="60" y="310" class="h2" fill="white">今すぐ相談してください</text>
+<rect x="120" y="500" rx="24" ry="24" width="840" height="120" class="green"/><text x="250" y="575" class="b" fill="white">LINEで無料相談</text>
+<rect x="120" y="670" rx="24" ry="24" width="840" height="120" class="blue"/><text x="300" y="745" class="b" fill="white">電話で相談</text>
+<rect x="120" y="840" rx="24" ry="24" width="840" height="120" class="orange"/><text x="240" y="915" class="b" fill="white">30秒診断を始める</text>
+<text x="60" y="1080" class="m" fill="#D5E4FF">注記: CTA/フォームは後でHTML重ね実装</text>
+<rect x="60" y="1300" rx="28" ry="28" width="960" height="420" fill="#123F7E" stroke="#3F6BA7" stroke-width="3"/>
+<text x="100" y="1400" class="b" fill="white">対応エリア / FAQ / 会社情報</text>
+<text x="100" y="1480" class="m" fill="#DDE9FF">フッター領域を確保しています</text>
+</svg>
